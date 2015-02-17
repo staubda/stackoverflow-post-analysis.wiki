@@ -1,7 +1,8 @@
 Welcome to the stackoverflow-post-analysis wiki!
 
 # Preliminary Analysis
-<a href="http://nbviewer.ipython.org/github/staubda/stackoverflow-post-analysis/blob/master/Data%20project%20-%20preliminary%20analysis.ipynb" target="_blank">View count as a function of title length and number of tags.</a>
+* <a href="http://nbviewer.ipython.org/github/staubda/stackoverflow-post-analysis/blob/master/Data%20project%20-%20preliminary%20analysis.ipynb" target="_blank">View count as a function of title length and number of tags.</a>
+* Data sourced from <a href="http://data.stackexchange.com/stackoverflow/queries" target="_blank">here</a>.
 
 # Project Goals
 * Create a web app for predicting the success of questions posted to StackOverflow. Questions can be retrieved via API call or direct entry of post text to app. Success can be defined as:
