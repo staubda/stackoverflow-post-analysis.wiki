@@ -36,6 +36,7 @@ Welcome to the stackoverflow-post-analysis wiki!
 * use of images
 * use of tables
 * proper capitalization and punctuation
+* saying thankyou
 
 # Tools and Techniques
 * scikit-learn, numpy, pandas, nltk, scipy
