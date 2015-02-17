@@ -22,7 +22,7 @@ Welcome to the stackoverflow-post-analysis wiki!
 5. Extract post features.
 6. Feed extracted features to fitted model, generate predictions.
 
-# Features
+# Candidate Features
 * post body length
 * title length
 * average sentence length
